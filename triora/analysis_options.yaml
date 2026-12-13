@@ -1,0 +1,7 @@
+# Default Flutter analysis. Deprecation notices from newer Flutter versions are informational only.
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**

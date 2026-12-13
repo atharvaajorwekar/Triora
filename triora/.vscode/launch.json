@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Triora (debug)", "request": "launch", "type": "dart", "program": "lib/main.dart" },
+    { "name": "Triora (release)", "request": "launch", "type": "dart", "program": "lib/main.dart", "flutterMode": "release" }
+  ]
+}
